@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+backend/deep_reservation.db
+.backup/
+.runtime/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+frontend/dist/
+
+# Local tools and generated QA artifacts
+.idea/
+.claude/
+qa-screenshots/
+
+# OS
+.DS_Store
+Thumbs.db

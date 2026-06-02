@@ -1,0 +1,49 @@
+{
+  "floors": {
+    "space": {
+      "active_id": "sample-main",
+      "items": [
+        {
+          "id": "sample-main",
+          "filename": "1f__sample-main.svg",
+          "name": "기본 공간 도면",
+          "uploaded_at": "2026-05-30T09:00:00+09:00"
+        },
+        {
+          "id": "sample-collab",
+          "filename": "1f__sample-collab.svg",
+          "name": "협업형 공간 도면",
+          "uploaded_at": "2026-05-30T09:10:00+09:00"
+        }
+      ]
+    },
+    "1f": {
+      "active_id": "sample-main",
+      "items": [
+        {
+          "id": "sample-main",
+          "filename": "1f__sample-main.svg",
+          "name": "1F Main Layout",
+          "uploaded_at": "2026-05-30T09:00:00+09:00"
+        },
+        {
+          "id": "sample-collab",
+          "filename": "1f__sample-collab.svg",
+          "name": "1F Collaboration Layout",
+          "uploaded_at": "2026-05-30T09:10:00+09:00"
+        }
+      ]
+    },
+    "2f": {
+      "active_id": "sample-lab",
+      "items": [
+        {
+          "id": "sample-lab",
+          "filename": "2f__sample-lab.svg",
+          "name": "2F Lab Layout",
+          "uploaded_at": "2026-05-30T09:20:00+09:00"
+        }
+      ]
+    }
+  }
+}

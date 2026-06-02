@@ -1,0 +1,92 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="900" fill="#F4F8FF"/>
+  <rect x="36" y="36" width="1328" height="828" rx="12" fill="#FFFFFF" stroke="#A4BFEB" stroke-width="4"/>
+
+  <g opacity="0.38" stroke="#DBE6F8" stroke-width="2">
+    <path d="M100 100H1300"/><path d="M100 200H1300"/><path d="M100 300H1300"/><path d="M100 400H1300"/>
+    <path d="M100 500H1300"/><path d="M100 600H1300"/><path d="M100 700H1300"/><path d="M100 800H1300"/>
+    <path d="M100 100V800"/><path d="M200 100V800"/><path d="M300 100V800"/><path d="M400 100V800"/>
+    <path d="M500 100V800"/><path d="M600 100V800"/><path d="M700 100V800"/><path d="M800 100V800"/>
+    <path d="M900 100V800"/><path d="M1000 100V800"/><path d="M1100 100V800"/><path d="M1200 100V800"/><path d="M1300 100V800"/>
+  </g>
+
+  <g stroke="#223F6D" stroke-width="10">
+    <path d="M120 120H1280V780H120V120Z"/>
+    <path d="M120 340H1280"/>
+    <path d="M420 120V340"/>
+    <path d="M760 120V340"/>
+    <path d="M1030 120V340"/>
+    <path d="M320 340V780"/>
+    <path d="M620 340V780"/>
+    <path d="M920 340V780"/>
+  </g>
+
+  <g fill="#EDF4FF" stroke="#87AAE8" stroke-width="2">
+    <rect x="126" y="126" width="288" height="208"/>
+    <rect x="426" y="126" width="328" height="208"/>
+    <rect x="766" y="126" width="258" height="208"/>
+    <rect x="1036" y="126" width="238" height="208" fill="#F7FAFF"/>
+    <rect x="126" y="346" width="188" height="428"/>
+    <rect x="326" y="346" width="288" height="428"/>
+    <rect x="626" y="346" width="288" height="428"/>
+    <rect x="926" y="346" width="348" height="428"/>
+  </g>
+
+  <g fill="#D8E5FB">
+    <rect x="170" y="182" width="200" height="96" rx="14"/>
+    <rect x="470" y="160" width="240" height="36" rx="10"/>
+    <rect x="470" y="216" width="240" height="36" rx="10"/>
+    <rect x="470" y="272" width="180" height="20" rx="10"/>
+    <rect x="814" y="158" width="160" height="40" rx="12"/>
+    <rect x="814" y="218" width="160" height="40" rx="12"/>
+    <rect x="1080" y="170" width="150" height="120" rx="16"/>
+
+    <rect x="158" y="384" width="124" height="58" rx="6"/>
+    <rect x="158" y="458" width="124" height="58" rx="6"/>
+    <rect x="158" y="532" width="124" height="58" rx="6"/>
+    <rect x="158" y="606" width="124" height="58" rx="6"/>
+
+    <rect x="356" y="384" width="226" height="140" rx="18" fill="#FFFFFF" stroke="#9DB8E7" stroke-width="2"/>
+    <rect x="356" y="548" width="226" height="188" rx="18"/>
+    <rect x="656" y="384" width="226" height="140" rx="18" fill="#FFFFFF" stroke="#9DB8E7" stroke-width="2"/>
+    <rect x="656" y="548" width="226" height="188" rx="18"/>
+
+    <rect x="970" y="384" width="260" height="62" rx="12"/>
+    <rect x="970" y="468" width="260" height="62" rx="12"/>
+    <rect x="970" y="552" width="260" height="62" rx="12"/>
+    <rect x="970" y="636" width="260" height="98" rx="16"/>
+  </g>
+
+  <g stroke="#223F6D" stroke-width="6" stroke-linecap="round">
+    <path d="M264 340V378"/>
+    <path d="M542 340V378"/>
+    <path d="M842 340V378"/>
+    <path d="M1138 340V378"/>
+  </g>
+
+  <g stroke="#6084C5" stroke-width="3">
+    <path d="M264 378A38 38 0 0 1 302 340"/>
+    <path d="M542 378A38 38 0 0 0 580 340"/>
+    <path d="M842 378A38 38 0 0 1 880 340"/>
+    <path d="M1138 378A38 38 0 0 0 1176 340"/>
+  </g>
+
+  <g font-family="Arial, sans-serif" fill="#223F6D">
+    <text x="270" y="156" font-size="26" font-weight="700" text-anchor="middle">R&amp;D LAB</text>
+    <text x="590" y="156" font-size="24" font-weight="700" text-anchor="middle">EQUIPMENT STORAGE</text>
+    <text x="895" y="156" font-size="24" font-weight="700" text-anchor="middle">ANALYSIS ROOM</text>
+    <text x="1155" y="156" font-size="24" font-weight="700" text-anchor="middle">SERVER</text>
+    <text x="220" y="726" font-size="24" font-weight="700" text-anchor="middle">LOCKER</text>
+    <text x="470" y="726" font-size="24" font-weight="700" text-anchor="middle">TEST BENCH 01</text>
+    <text x="770" y="726" font-size="24" font-weight="700" text-anchor="middle">TEST BENCH 02</text>
+    <text x="1100" y="726" font-size="24" font-weight="700" text-anchor="middle">RESEARCH POD</text>
+    <text x="700" y="326" font-size="18" font-weight="400" text-anchor="middle">SERVICE CORRIDOR</text>
+    <text x="82" y="86" font-size="22" font-weight="700">2F LAB LAYOUT</text>
+  </g>
+
+  <g font-family="Arial, sans-serif" fill="#6F89B5" font-size="14">
+    <text x="1228" y="838">Scale 1 : 200</text>
+    <text x="180" y="104">N</text>
+    <path d="M174 124L180 108L186 124" stroke="#6F89B5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

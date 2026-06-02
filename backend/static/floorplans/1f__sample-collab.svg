@@ -1,0 +1,93 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="900" fill="#F5F9FF"/>
+  <rect x="36" y="36" width="1328" height="828" rx="12" fill="#FFFFFF" stroke="#A3BEEA" stroke-width="4"/>
+
+  <g opacity="0.38" stroke="#D9E5F7" stroke-width="2">
+    <path d="M100 100H1300"/><path d="M100 200H1300"/><path d="M100 300H1300"/><path d="M100 400H1300"/>
+    <path d="M100 500H1300"/><path d="M100 600H1300"/><path d="M100 700H1300"/><path d="M100 800H1300"/>
+    <path d="M100 100V800"/><path d="M200 100V800"/><path d="M300 100V800"/><path d="M400 100V800"/>
+    <path d="M500 100V800"/><path d="M600 100V800"/><path d="M700 100V800"/><path d="M800 100V800"/>
+    <path d="M900 100V800"/><path d="M1000 100V800"/><path d="M1100 100V800"/><path d="M1200 100V800"/><path d="M1300 100V800"/>
+  </g>
+
+  <g stroke="#24467A" stroke-width="10">
+    <path d="M120 120H1280V780H120V120Z"/>
+    <path d="M120 300H1280"/>
+    <path d="M720 120V300"/>
+    <path d="M960 120V300"/>
+    <path d="M320 300V780"/>
+    <path d="M760 300V780"/>
+    <path d="M1020 300V780"/>
+  </g>
+
+  <g fill="#ECF3FF" stroke="#87A9E4" stroke-width="2">
+    <rect x="126" y="126" width="588" height="168"/>
+    <rect x="726" y="126" width="228" height="168"/>
+    <rect x="966" y="126" width="308" height="168"/>
+    <rect x="126" y="306" width="188" height="468"/>
+    <rect x="326" y="306" width="428" height="468"/>
+    <rect x="766" y="306" width="248" height="468"/>
+    <rect x="1026" y="306" width="248" height="468" fill="#F7FAFF"/>
+  </g>
+
+  <g fill="#D8E6FC">
+    <rect x="176" y="176" width="488" height="22" rx="8"/>
+    <rect x="176" y="214" width="488" height="22" rx="8"/>
+    <rect x="176" y="252" width="488" height="22" rx="8"/>
+    <circle cx="840" cy="210" r="52"/>
+    <rect x="1046" y="160" width="188" height="32" rx="12"/>
+    <rect x="1046" y="210" width="188" height="32" rx="12"/>
+    <rect x="1046" y="260" width="140" height="16" rx="8"/>
+
+    <rect x="158" y="344" width="124" height="52" rx="6"/>
+    <rect x="158" y="416" width="124" height="52" rx="6"/>
+    <rect x="158" y="488" width="124" height="52" rx="6"/>
+    <rect x="158" y="560" width="124" height="52" rx="6"/>
+
+    <rect x="374" y="372" width="332" height="162" rx="22" fill="#FFFFFF" stroke="#9CB7E8" stroke-width="2"/>
+    <rect x="396" y="394" width="288" height="118" rx="14"/>
+    <rect x="398" y="564" width="128" height="98" rx="16"/>
+    <rect x="552" y="564" width="128" height="98" rx="16"/>
+
+    <rect x="810" y="356" width="160" height="94" rx="16"/>
+    <rect x="810" y="472" width="160" height="94" rx="16"/>
+    <rect x="810" y="588" width="160" height="94" rx="16"/>
+
+    <rect x="1054" y="360" width="192" height="52" rx="10"/>
+    <rect x="1054" y="438" width="192" height="52" rx="10"/>
+    <rect x="1054" y="516" width="192" height="52" rx="10"/>
+    <rect x="1054" y="594" width="192" height="110" rx="16"/>
+  </g>
+
+  <g stroke="#24467A" stroke-width="6" stroke-linecap="round">
+    <path d="M540 300V336"/>
+    <path d="M856 300V336"/>
+    <path d="M1144 300V336"/>
+    <path d="M220 300V336"/>
+  </g>
+
+  <g stroke="#6086CA" stroke-width="3">
+    <path d="M540 336A36 36 0 0 1 576 300"/>
+    <path d="M856 336A36 36 0 0 0 892 300"/>
+    <path d="M1144 336A36 36 0 0 0 1180 300"/>
+    <path d="M220 336A36 36 0 0 1 256 300"/>
+  </g>
+
+  <g font-family="Arial, sans-serif" fill="#24467A">
+    <text x="420" y="156" font-size="28" font-weight="700" text-anchor="middle">TOWNHALL / WORKSHOP</text>
+    <text x="840" y="156" font-size="24" font-weight="700" text-anchor="middle">HUB</text>
+    <text x="1120" y="156" font-size="24" font-weight="700" text-anchor="middle">CAFE BAR</text>
+    <text x="220" y="560" font-size="24" font-weight="700" text-anchor="middle">PHONE BANK</text>
+    <text x="540" y="356" font-size="28" font-weight="700" text-anchor="middle">PROJECT STUDIO</text>
+    <text x="540" y="706" font-size="22" font-weight="700" text-anchor="middle">MOVEABLE TABLES</text>
+    <text x="890" y="706" font-size="24" font-weight="700" text-anchor="middle">MEETING SUITE</text>
+    <text x="1150" y="706" font-size="24" font-weight="700" text-anchor="middle">LOUNGE STEPS</text>
+    <text x="82" y="86" font-size="22" font-weight="700">1F COLLAB LAYOUT</text>
+  </g>
+
+  <g font-family="Arial, sans-serif" fill="#6E87B1" font-size="14">
+    <text x="1230" y="838">Scale 1 : 200</text>
+    <text x="178" y="104">N</text>
+    <path d="M172 124L178 108L184 124" stroke="#6E87B1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,113 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="900" fill="#F4F8FF"/>
+  <rect x="36" y="36" width="1328" height="828" rx="12" fill="#FFFFFF" stroke="#9BB7E8" stroke-width="4"/>
+
+  <g opacity="0.45">
+    <path d="M96 96H1304" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M96 196H1304" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M96 296H1304" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M96 396H1304" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M96 496H1304" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M96 596H1304" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M96 696H1304" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M96 796H1304" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M96 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M196 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M296 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M396 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M496 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M596 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M696 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M796 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M896 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M996 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M1096 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M1196 96V804" stroke="#DCE7F8" stroke-width="2"/>
+    <path d="M1296 96V804" stroke="#DCE7F8" stroke-width="2"/>
+  </g>
+
+  <g>
+    <path d="M120 120H1280V780H120V120Z" stroke="#264A84" stroke-width="10"/>
+    <path d="M120 260H1280" stroke="#264A84" stroke-width="10"/>
+    <path d="M120 520H1280" stroke="#264A84" stroke-width="10"/>
+    <path d="M420 120V260" stroke="#264A84" stroke-width="10"/>
+    <path d="M790 120V260" stroke="#264A84" stroke-width="10"/>
+    <path d="M1040 120V260" stroke="#264A84" stroke-width="10"/>
+    <path d="M320 520V780" stroke="#264A84" stroke-width="10"/>
+    <path d="M720 520V780" stroke="#264A84" stroke-width="10"/>
+    <path d="M980 520V780" stroke="#264A84" stroke-width="10"/>
+    <path d="M860 260V520" stroke="#264A84" stroke-width="10"/>
+    <path d="M520 260V520" stroke="#264A84" stroke-width="10"/>
+  </g>
+
+  <g fill="#EAF2FF" stroke="#7FA4E6" stroke-width="2">
+    <rect x="126" y="126" width="288" height="128"/>
+    <rect x="426" y="126" width="358" height="128"/>
+    <rect x="796" y="126" width="238" height="128"/>
+    <rect x="1046" y="126" width="228" height="128"/>
+    <rect x="126" y="526" width="188" height="248"/>
+    <rect x="326" y="526" width="388" height="248"/>
+    <rect x="726" y="526" width="248" height="248"/>
+    <rect x="986" y="526" width="288" height="248"/>
+    <rect x="126" y="266" width="388" height="248"/>
+    <rect x="526" y="266" width="328" height="248"/>
+    <rect x="866" y="266" width="408" height="248" fill="#F7FAFF"/>
+  </g>
+
+  <g fill="#DCE8FA">
+    <rect x="160" y="560" width="120" height="54" rx="6"/>
+    <rect x="160" y="626" width="120" height="54" rx="6"/>
+    <rect x="372" y="560" width="296" height="26" rx="8"/>
+    <rect x="372" y="604" width="296" height="26" rx="8"/>
+    <rect x="372" y="648" width="296" height="26" rx="8"/>
+    <rect x="760" y="568" width="180" height="164" rx="12"/>
+    <rect x="1024" y="560" width="212" height="40" rx="10"/>
+    <rect x="1024" y="616" width="212" height="40" rx="10"/>
+    <rect x="1024" y="672" width="212" height="40" rx="10"/>
+    <rect x="172" y="302" width="296" height="176" rx="18" fill="#FFFFFF" stroke="#9AB8E8" stroke-width="2"/>
+    <rect x="566" y="302" width="248" height="176" rx="18" fill="#FFFFFF" stroke="#9AB8E8" stroke-width="2"/>
+  </g>
+
+  <g stroke="#264A84" stroke-width="6" stroke-linecap="round">
+    <path d="M342 260V294"/>
+    <path d="M582 260V294"/>
+    <path d="M922 260V294"/>
+    <path d="M218 520V554"/>
+    <path d="M546 520V554"/>
+    <path d="M842 520V554"/>
+    <path d="M1128 520V554"/>
+  </g>
+
+  <g stroke="#5D84C9" stroke-width="3">
+    <path d="M342 294A34 34 0 0 1 376 260"/>
+    <path d="M582 294A34 34 0 0 0 616 260"/>
+    <path d="M922 294A34 34 0 0 0 956 260"/>
+    <path d="M218 554A34 34 0 0 1 252 520"/>
+    <path d="M546 554A34 34 0 0 0 580 520"/>
+    <path d="M842 554A34 34 0 0 1 876 520"/>
+    <path d="M1128 554A34 34 0 0 0 1162 520"/>
+  </g>
+
+  <g font-family="Arial, sans-serif" fill="#264A84">
+    <text x="270" y="190" font-size="26" font-weight="700" text-anchor="middle">MEETING A</text>
+    <text x="605" y="190" font-size="26" font-weight="700" text-anchor="middle">MEETING B</text>
+    <text x="915" y="190" font-size="24" font-weight="700" text-anchor="middle">PHONE 1</text>
+    <text x="1160" y="190" font-size="24" font-weight="700" text-anchor="middle">LOUNGE</text>
+    <text x="320" y="404" font-size="28" font-weight="700" text-anchor="middle">OPEN COLLAB</text>
+    <text x="690" y="404" font-size="28" font-weight="700" text-anchor="middle">MEETING C</text>
+    <text x="1070" y="404" font-size="28" font-weight="700" text-anchor="middle">WORK CAFE</text>
+    <text x="220" y="654" font-size="24" font-weight="700" text-anchor="middle">FOCUS 01</text>
+    <text x="520" y="654" font-size="24" font-weight="700" text-anchor="middle">BENCH DESK</text>
+    <text x="850" y="654" font-size="24" font-weight="700" text-anchor="middle">PROJECT ROOM</text>
+    <text x="1130" y="654" font-size="24" font-weight="700" text-anchor="middle">SUPPORT</text>
+    <text x="700" y="488" font-size="18" font-weight="400" text-anchor="middle">MAIN CORRIDOR</text>
+    <text x="82" y="86" font-size="22" font-weight="700">1F MAIN LAYOUT</text>
+  </g>
+
+  <g font-family="Arial, sans-serif" fill="#6B84AE" font-size="14">
+    <text x="180" y="104">N</text>
+    <path d="M174 124L180 108L186 124" stroke="#6B84AE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1088" y="836">Scale 1 : 200</text>
+    <text x="1190" y="836">Grid 1m</text>
+  </g>
+</svg>
